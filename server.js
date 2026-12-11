@@ -26,10 +26,12 @@ const axiosInstance = axios.create({
 });
 
 const MODEL_MAPPING = {
-  'kimi': "moonshotai/kimi-k3.1-pro",
-  'glm': "z-ai/glm-5.3-flash",
-  'mistral': "mistralai/mistral-large-4-1t-a52b",
-  'nvidia': "nvidia/nemotron-3-ultra-550b-a55b"
+  'glm': "z-ai/glm-5-3-flash",               # Fixed hyphen slug (was 5.3)
+'minimax': "minimaxai/minimax-m3.1-flash", # Top all-rounder for RP dialogue & speed
+'step5': "stepfun-ai/step-5-preview",      # Fast 27B-active, massive memory
+'kimi': "moonshotai/kimi-k3.1-pro",        # Slow, top-tier literary quality
+'mistral': "mistralai/mistral-large-4-1t-a52b", # Great prose (active until Dec 15)
+'nvidia': "nvidia/nemotron-3.5-super-vl-120b-a12b"
 };
 
 const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
