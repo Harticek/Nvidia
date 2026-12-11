@@ -26,7 +26,7 @@ const axiosInstance = axios.create({
 });
 
 const MODEL_MAPPING = {
-'glm': "z-ai/glm-5-3-flash",               
+'glm': "z-ai/glm-5.3-flash",               
 'minimax': "minimaxai/minimax-m3.1-flash", 
 'step5': "stepfun-ai/step-5-preview",      
 'kimi': "moonshotai/kimi-k3.1-pro",        
